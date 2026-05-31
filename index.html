@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form basics in HTML</title>
+</head>
+<body>
+    <style>
+        body{
+            background-color: white;
+            opacity: 0.95;
+            background-image: url(images/student\ background.jpeg);
+            background-size: cover;
+            background-position: center;
+        }
+        
+    </style>
+    </div>
+    <div>
+        <form action=""  method="">
+         <fieldset>
+            <Legend>studemt registeration form </Legend>
+            <p>
+                <label for="FirstName">First Name:</label><br>
+                <input type="text" name="FirstName" id="FirstName" placeholder=" Enter First Name" required>
+            </p>
+            <p>
+                <label for="Middle Name">Middle Name:</label><br>
+                <input type="text" name="Middle Name" id="Middle Name" placeholder=" Enter Middle Name" required>
+            </p>
+            <p>
+                <label for="Last Name">Last Name:</label><br>
+                <input type="text" name="Last Name" id="Last Name" placeholder=" Enter Last Name" required>
+            </p>
+            <p>
+                <label for="Password">Password:</label><br>
+                <input type="password" name="password" id="password" placeholder="Enetr password" required maxlength="6">
+            </p>
+            <p>
+                <label for="Email address">Email address:</label><br>
+                <input type="email" name="email" id="Email" placeholder="Enter email address" required>
+            </p>
+            <p>
+                <label for="Telephone:">Telephone</label><br>
+                <input type="tel" name="Telephone" id="Telephone" placeholder="Enetr Telephone Number" required>
+            </p>
+            <p>
+                <label for="Gender">Gender</label><br>
+                <input type="radio" name="Gender" id="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="Gender" id="Female">
+                <label for="Female">Female</label>
+                
+            </p>
+            <p>
+                <label for="Favorite course(select all that apply)">Favorite course</label><br>
+                <input type="checkbox" name="Favorite course" id="HTML">
+                <label for="Html">Html</label><br>
+                <input type="checkbox" name="Favorite course" id="Python">
+                <label for="Python">Python</label><br>
+                <input  type="checkbox" name="Favorite course" id="Web design ">
+                <label for="Python">Python</label><br>
+                <input type="checkbox" name="Favorite course" id="ISlamic">
+                <label for="ISlamic">ISlamic</label><br>
+                <input type="checkbox" name="Favorite course" id="MAth">
+                <label for="math">math</label><br>
+                <input type="checkbox" name="Favorite course" id="English">
+                <label for="English">English</label><br>
+            </p>
+            <p>
+                <input type="submit" name="registeration form" id="registeration form" value="Save data">
+               <br>
+                <br>
+                <input type="reset" name="clear form" id="clear form" value=" clear form ">
+               
+            </p>
+     </fieldset>
+    </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basic form web design</title>
+    <style>
+        body{
+            background-color:white;
+            opacity: 0.95;
+            background-image: url(images/teacherbackground.jpeg);
+            background-size: cover;
+            background-position: center;
+        }
+        
+     </style>
+</head>
+<body>
+    
+    <form action="" method="">
+        <fieldset>
+            <legend>Teacher Registration Form</legend>
+
+            <p>
+            <label for="Teacher first name">Teacher First Name</label><br>
+            <input type="text" name="Teacher First Name" id="Teacher First Name" placeholder="Enter your first name" required>
+            </p>
+            <p>
+            <label for="Teacher Middle Name">Teacher Middle Name</label><br>
+            <input type="text" name="Teacher Middle Name" id="Teacher Middle Name" placeholder="Enetr your middle name" required>
+            </p>
+            <p>
+            <label for="Teacher Last Name">Teacher Last Name</label><br>
+            <input type="text" name="Teacher Last Name" id="Teacher Last Name" placeholder="Enetr your last name" required></p>
+            <p>
+                <label for="Password">Password</label><br>
+                <input type="password" name="password" id="password" placeholder="Enter the password" maxlength="6" required>
+            </p>
+            <P>
+                <label for="Email addres">Email address </label><br>
+                <input type="email" name="email address" id="email addres" placeholder="Enter your email address" required>
+            </P>
+            <p>
+
+            <label for="Telephone Number">Telephone Number</label><br>
+            <input type="tel" name="Telephone Number" id="Telephone Number" placeholder="Enter your mobile number" required></p>
+            <p>
+                <label for="Gender">Gender</label><br>
+                <input type="radio" name="Gender" id="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="Gender" id="Female">
+                <label for="Female">Female</label>
+            </p>
+            <p>
+                <label for="Teaching subjects">Teaching Subjects </label><br>
+                <br>
+                <input type="checkbox" name="Teaching course" id="Mathematics">
+                <label for="Mathematics">Mathematics</label><br>
+                <input type="checkbox" name="Teaching subjects" id="Englsih">
+                <label for="English">English</label><br>
+                <input type="checkbox" name="Teaching subjects" id="Chemistry">
+                <label for="Chemistry">Chemistry</label><br>
+                <input type="checkbox" name="Teaching subjects" id="physics">
+                <label for="physics">physics</label><br>
+            </p>
+            <p>
+                <label for="Years of experience">Years of experience</label><br>
+                <input type="number" name="Years of experience" id="Years of experience" placeholder="Enter Years of Experience" required>
+            </p>
+            <p>
+                <label for="Qualifications">Qualifications</label><br>
+                <input type="text" name="Qualifications" id="Qualifications" placeholder="Enetr your current degree" required>
+            </p>
+            <p>
+                <label for="Address">Address</label><br>
+                <input type="text" name="Address" id="Address" placeholder="Enetr your address" required>
+            </p>
+            <p>
+                <input type="submit" name="registeration form" id="registeration form" value="save data">
+                <br><br>
+                <input type="reset" name="reset data " id="reset data " value="clear data">
+            </p>
+        </fieldset>
+
+    </form>
+</body>
+</html>

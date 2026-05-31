@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>university Form</title>
+    <style>
+        body{
+            background-color: white;
+            opacity: 0.95;
+            background-image:url(images/university\ background.jpeg);
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            
+        }
+        
+        
+        
+    </style>
+</head>
+<body>
+    
+    
+    <form action="" method="">
+        <fieldset>
+            <legend>University Admission Form</legend>
+            <p>
+                <label for="First Name">First Name</label><br>
+                <input type="text" name="FirstName" id="FirstName" placeholder="Enter your first name " required>
+            </p>
+            <p>
+                <label for="Middle Name">Middle Name</label><br>
+                <input type="text" name="FirstName" id="MiddleName" placeholder="Enter your middle name " required>
+            </p>
+            <p>
+                <label for="Last Name">Last Name</label><br>
+                <input type="text" name="LastName" id="LastName" placeholder="Enter your Last name " required>
+            </p>
+            <p>
+                <label for="password">Password</label><br>
+                <input type="password" name="Password" id="password" placeholder="Enter your password " required maxlength="8">
+            </p>
+            <p>
+                <label for="Email addres">Email address</label><br>
+                <input type="email" name="Emailaddress" id="Emailaddress" placeholder="Enter your email addres " required>
+            </p>
+            <p>
+                <label for="Telephone Number">Telephone Number</label><br>
+                <input type="tel" name="TelephoneNumber" id="TelephoneNumber" placeholder="Enter your mobile number " required>
+            </p>
+            <p>
+                <label for="date">Date of birth</label><br>
+                <input type="date" name="Dateof birth" id="date of birth">
+            </p>
+            <p>
+                <label for="Gender">Gender</label><br>
+                <input type="radio" name="Gender" id="Male">
+                <label for="Male">Male</label>
+                <input type="radio" name="Gender" id="Female">
+                <label for="Female">Female</label>
+            </p>
+            <p>
+                <label for="Student ID">Student ID</label><br>
+                <input type="number" name="StudentID" id="StudentID" placeholder="enetr your ID" required>
+            </p>
+            <p>
+                <label for="Program Applying">Program Applying</label><br>
+                <select name="Program Applying" id="ProgramApplying">
+                    <option value="Computer science">Computer science</option>
+                    <option value="information Technology">information Technology</option>
+                    <option value="Networking">Networking</option>
+                    <option value="Business Administration">Business Administration</option>
+                    <option value="Public Administration">public Administration</option>
+                    <option value="Eduction">Eduction</option>
+                </select>
+            </p>
+            <p>
+                <label for="previous school">previous school</label><br>
+                <input type="text" name="previous school" id="previous school" placeholder="Enter your previous school " required>
+            </p>
+            <p>
+                
+                <label for="skills">skills</label><br>
+                <input type="checkbox" name="skills" id="HTML">
+                <label for="Html">Html</label><br>
+                <input type="checkbox" name="skills" id="Python">
+                <label for="Python">Python</label><br>
+                <input  type="checkbox" name="skills" id="Web design ">
+                <label for="Python">Python</label><br>
+                <input type="checkbox" name="skills" id="Microsoft Office">
+                <label for="ISlamic">Microsoft Office</label><br>
+                <input type="checkbox" name="skills" id="Networking">
+                <label for="math">Networking</label><br>
+            </p>
+            <p>
+                <label for="Address">Address</label>
+             <textarea name="Address" id="Address"></textarea>
+            </p>
+            <p>
+                <input type="submit" name="University Admission Applying" id="University Admission Applying" value="save data ">
+                <br><br>
+                <input type="reset" name="reset data" id="rest data " value="clear data ">
+            </p>
+        </fieldset>
+    </form>
+</body>
+</html>
